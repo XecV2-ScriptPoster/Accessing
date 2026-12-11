@@ -1,5 +1,5 @@
 # Accessing
 
-a lua script for roblox game accessing
+we do hax!
 
-> WnfN8kEuyz you mad? bro
+> https://discord.gg/WnfN8kEuyz JOIN OUR CLUB!
